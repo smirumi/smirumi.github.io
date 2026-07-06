@@ -1,1 +1,0 @@
-# smirumi.github.io
